@@ -1,8 +1,8 @@
 c ============================================================================
 c  Pashto (Avestan) - phonetic Pashto typed in the Avestan script
 c  Positional layout (QWERTY key positions); same rules serve desktop + touch.
-c  Dotted consonants use U+0307 (combining dot ABOVE) so they render in
-c  Noto Sans Avestan without a custom font.
+c  Dotted consonants use U+0307 (dot above) and U+0323 (dot below for r) so
+c  they render in Noto Sans Avestan without a custom font.
 c ============================================================================
 
 store(&VERSION) '17.0'
@@ -22,16 +22,17 @@ begin Unicode > use(main)
 c ---------------------------------------------------------------------------
 c  Stores
 c ---------------------------------------------------------------------------
-c Base letters that can carry a dot above (d, r, c-hat, j)
+c Base letters that can carry a combining dot (d, r, c-hat, j)
 store(dotBase) U+10B1B U+10B2D U+10B17 U+10B18
 
 group(main) using keys
 
 c ---------------------------------------------------------------------------
-c  Smart backspace: base letter + U+0307 is deleted in ONE tap.
+c  Smart backspace: base letter + combining dot is deleted in ONE tap.
 c  (Kept first in the group so it always wins over the default backspace.)
 c ---------------------------------------------------------------------------
 any(dotBase) U+0307 + [K_BKSP] > nul
+any(dotBase) U+0323 + [K_BKSP] > nul
 
 c ---------------------------------------------------------------------------
 c  DEFAULT layer - vowels (7 primary)
@@ -75,7 +76,7 @@ c ---------------------------------------------------------------------------
 + [SHIFT K_T] > U+10B1D               c retroflex t
 + [SHIFT K_P] > U+10B1F               c f
 + [SHIFT K_D] > U+10B1B U+0307        c retroflex d
-+ [SHIFT K_R] > U+10B2D U+0307        c retroflex r
++ [SHIFT K_R] > U+10B2D U+0323        c retroflex r (dot below)
 + [SHIFT K_S] > U+10B34               c s-dot-hacek
 + [SHIFT K_Z] > U+10B32               c z-hacek
 + [SHIFT K_C] > U+10B17 U+0307        c ts
