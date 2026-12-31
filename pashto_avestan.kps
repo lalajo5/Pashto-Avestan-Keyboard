@@ -5,44 +5,43 @@
     <FileVersion>7.0</FileVersion>
   </System>
   <Options>
-    <ExecuteProgram></ExecuteProgram>
-    <MSIFileName></MSIFileName>
-    <MSIOptions></MSIOptions>
+    <FollowKeyboardVersion/>
   </Options>
   <Info>
-    <Name URL="">Pashto Avestan</Name>
-    <Copyright URL="">Custom</Copyright>
+    <Name URL="">Pashto (Avestan)</Name>
+    <Copyright URL="">(c) 2026 Custom</Copyright>
     <Author URL="">Custom</Author>
-    <Version URL="">1.0</Version>
+    <Version URL="">2.0</Version>
+    <Description URL="">Phonetic Pashto keyboard using the Avestan script.</Description>
   </Info>
   <Files>
     <File>
       <Name>pashto_avestan.kmx</Name>
-      <Description>Keyboard Pashto Avestan</Description>
+      <Description>Keyboard Pashto (Avestan)</Description>
       <CopyLocation>0</CopyLocation>
       <FileType>.kmx</FileType>
     </File>
     <File>
       <Name>pashto_avestan.js</Name>
-      <Description>Keyboard Pashto Avestan Web/Touch</Description>
+      <Description>Keyboard Pashto (Avestan) touch/web</Description>
       <CopyLocation>0</CopyLocation>
       <FileType>.js</FileType>
     </File>
     <File>
-      <Name>PashtoAvestan.ttf</Name>
-      <Description>Font Pashto Avestan</Description>
+      <Name>NotoSansAvestan-Regular.ttf</Name>
+      <Description>Font Noto Sans Avestan (SIL OFL)</Description>
       <CopyLocation>0</CopyLocation>
       <FileType>.ttf</FileType>
     </File>
   </Files>
   <Keyboards>
     <Keyboard>
-      <Name>Pashto Avestan</Name>
+      <Name>Pashto (Avestan)</Name>
       <ID>pashto_avestan</ID>
-      <Version>1.0</Version>
+      <Version>2.0</Version>
       <RTL>True</RTL>
-      <OSKFont>PashtoAvestan.ttf</OSKFont>
-      <DisplayFont>PashtoAvestan.ttf</DisplayFont>
+      <OSKFont>NotoSansAvestan-Regular.ttf</OSKFont>
+      <DisplayFont>NotoSansAvestan-Regular.ttf</DisplayFont>
       <Languages>
         <Language ID="ps-Avst">Pashto (Avestan)</Language>
       </Languages>
