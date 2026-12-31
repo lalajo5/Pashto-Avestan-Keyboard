@@ -56,8 +56,9 @@
           {
             "id": 4,
             "key": [
-              { "id": "K_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 150 },
-              { "id": "K_SPACE", "text": " ", "width": 650 },
+              { "id": "T_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 140 },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 110 },
+              { "id": "K_SPACE", "text": " ", "width": 550 },
               { "id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 200 }
             ]
           }
@@ -116,8 +117,9 @@
           {
             "id": 4,
             "key": [
-              { "id": "K_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 150 },
-              { "id": "K_SPACE", "text": " ", "width": 650 },
+              { "id": "T_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 140 },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 110 },
+              { "id": "K_SPACE", "text": " ", "width": 550 },
               { "id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 200 }
             ]
           }
@@ -159,7 +161,7 @@
           {
             "id": 3,
             "key": [
-              { "id": "K_SYM", "text": "#+=", "sp": 1, "nextlayer": "symbols", "width": 140 },
+              { "id": "T_SYM", "text": "#+=", "sp": 1, "nextlayer": "symbols", "width": 140 },
               { "id": "U_002E", "text": "." },
               { "id": "U_060C", "text": "،" },
               { "id": "U_061F", "text": "؟" },
@@ -171,8 +173,9 @@
           {
             "id": 4,
             "key": [
-              { "id": "K_ABC", "text": "𐬞𐬙𐬛", "sp": 1, "nextlayer": "default", "width": 150 },
-              { "id": "K_SPACE", "text": " ", "width": 650 },
+              { "id": "T_ABC", "text": "𐬞𐬙𐬛", "sp": 1, "nextlayer": "default", "width": 140 },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 110 },
+              { "id": "K_SPACE", "text": " ", "width": 550 },
               { "id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 200 }
             ]
           }
@@ -214,7 +217,7 @@
           {
             "id": 3,
             "key": [
-              { "id": "K_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 140 },
+              { "id": "T_NUM", "text": "۱۲۳", "sp": 1, "nextlayer": "numeric", "width": 140 },
               { "id": "U_002E", "text": "." },
               { "id": "U_060C", "text": "،" },
               { "id": "U_061F", "text": "؟" },
@@ -226,8 +229,9 @@
           {
             "id": 4,
             "key": [
-              { "id": "K_ABC", "text": "𐬞𐬙𐬛", "sp": 1, "nextlayer": "default", "width": 150 },
-              { "id": "K_SPACE", "text": " ", "width": 650 },
+              { "id": "T_ABC", "text": "𐬞𐬙𐬛", "sp": 1, "nextlayer": "default", "width": 140 },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": 1, "width": 110 },
+              { "id": "K_SPACE", "text": " ", "width": 550 },
               { "id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 200 }
             ]
           }
@@ -236,3 +240,4 @@
     ]
   }
 }
+
