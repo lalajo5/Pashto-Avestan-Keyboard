@@ -1,0 +1,9 @@
+store(&VERSION) '15.0'
+store(&NAME) 'Pashto Avestan'
+store(&TARGETS) 'any'
+store(&LAYOUTFILE) 'pashto_avestan.keyman-touch-layout'
+store(&KMW_RTL) '1'
+
+begin Unicode > use(main)
+
+group(main) using keys
