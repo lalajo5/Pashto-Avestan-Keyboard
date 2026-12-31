@@ -1,765 +1,4 @@
 {
-  "tablet": {
-    "font": "Noto Sans Avestan",
-    "displayUnderlying": false,
-    "layer": [
-      {
-        "id": "default",
-        "row": [
-          {
-            "id": 1,
-            "key": [
-              {
-                "id": "K_Q",
-                "text": "𐬖"
-              },
-              {
-                "id": "K_W",
-                "text": "𐬬"
-              },
-              {
-                "id": "K_E",
-                "text": "𐬈"
-              },
-              {
-                "id": "K_R",
-                "text": "𐬭"
-              },
-              {
-                "id": "K_T",
-                "text": "𐬙",
-                "sk": [
-                  {
-                    "id": "U_10B1A",
-                    "text": "𐬚"
-                  }
-                ]
-              },
-              {
-                "id": "K_Y",
-                "text": "𐬫"
-              },
-              {
-                "id": "K_U",
-                "text": "𐬎",
-                "sk": [
-                  {
-                    "id": "U_10B0F",
-                    "text": "𐬏"
-                  }
-                ]
-              },
-              {
-                "id": "K_I",
-                "text": "𐬌",
-                "sk": [
-                  {
-                    "id": "U_10B0D",
-                    "text": "𐬍"
-                  }
-                ]
-              },
-              {
-                "id": "K_O",
-                "text": "𐬊",
-                "sk": [
-                  {
-                    "id": "U_10B0B",
-                    "text": "𐬋"
-                  }
-                ]
-              },
-              {
-                "id": "K_P",
-                "text": "𐬞"
-              }
-            ]
-          },
-          {
-            "id": 2,
-            "key": [
-              {
-                "id": "K_A",
-                "text": "𐬀",
-                "sk": [
-                  {
-                    "id": "U_10B02",
-                    "text": "𐬂"
-                  },
-                  {
-                    "id": "U_10B03",
-                    "text": "𐬃"
-                  }
-                ]
-              },
-              {
-                "id": "K_S",
-                "text": "𐬯"
-              },
-              {
-                "id": "K_D",
-                "text": "𐬛",
-                "sk": [
-                  {
-                    "id": "U_10B1C",
-                    "text": "𐬜"
-                  }
-                ]
-              },
-              {
-                "id": "K_F",
-                "text": "𐬁"
-              },
-              {
-                "id": "K_G",
-                "text": "𐬔"
-              },
-              {
-                "id": "K_H",
-                "text": "𐬵"
-              },
-              {
-                "id": "K_J",
-                "text": "𐬘"
-              },
-              {
-                "id": "K_K",
-                "text": "𐬐"
-              },
-              {
-                "id": "K_L",
-                "text": "𐬮"
-              },
-              {
-                "id": "K_COLON",
-                "text": "𐬱"
-              }
-            ]
-          },
-          {
-            "id": 3,
-            "key": [
-              {
-                "id": "K_SHIFT",
-                "text": "*Shift*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "shift"
-              },
-              {
-                "id": "K_Z",
-                "text": "𐬰"
-              },
-              {
-                "id": "K_X",
-                "text": "𐬑",
-                "sk": [
-                  {
-                    "id": "U_10B13",
-                    "text": "𐬓"
-                  }
-                ]
-              },
-              {
-                "id": "K_C",
-                "text": "𐬗"
-              },
-              {
-                "id": "K_V",
-                "text": "𐬆",
-                "sk": [
-                  {
-                    "id": "U_10B07",
-                    "text": "𐬇"
-                  }
-                ]
-              },
-              {
-                "id": "K_B",
-                "text": "𐬠"
-              },
-              {
-                "id": "K_N",
-                "text": "𐬥",
-                "sk": [
-                  {
-                    "id": "U_10B29",
-                    "text": "𐬩"
-                  },
-                  {
-                    "id": "U_10B04",
-                    "text": "𐬄"
-                  },
-                  {
-                    "id": "U_10B05",
-                    "text": "𐬅"
-                  }
-                ]
-              },
-              {
-                "id": "K_M",
-                "text": "𐬨"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "150"
-              }
-            ]
-          },
-          {
-            "id": 4,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "shift",
-        "row": [
-          {
-            "id": 1,
-            "key": [
-              {
-                "id": "K_Q",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_W",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_E",
-                "text": "𐬉"
-              },
-              {
-                "id": "K_R",
-                "text": "𐬭̣"
-              },
-              {
-                "id": "K_T",
-                "text": "𐬝"
-              },
-              {
-                "id": "K_Y",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_U",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_I",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_O",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_P",
-                "text": "𐬟"
-              }
-            ]
-          },
-          {
-            "id": 2,
-            "key": [
-              {
-                "id": "K_A",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_S",
-                "text": "𐬴"
-              },
-              {
-                "id": "K_D",
-                "text": "𐬛̇"
-              },
-              {
-                "id": "K_F",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_G",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_H",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_J",
-                "text": "𐬘̇"
-              },
-              {
-                "id": "K_K",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_L",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_COLON",
-                "text": "",
-                "sp": "9"
-              }
-            ]
-          },
-          {
-            "id": 3,
-            "key": [
-              {
-                "id": "K_SHIFT",
-                "text": "*Shift*",
-                "sp": "2",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_Z",
-                "text": "𐬲"
-              },
-              {
-                "id": "K_X",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_C",
-                "text": "𐬗̇"
-              },
-              {
-                "id": "K_V",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_B",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_N",
-                "text": "𐬧"
-              },
-              {
-                "id": "K_M",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "150"
-              }
-            ]
-          },
-          {
-            "id": 4,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "numeric",
-        "row": [
-          {
-            "id": 1,
-            "key": [
-              {
-                "id": "U_06F1",
-                "text": "۱"
-              },
-              {
-                "id": "U_06F2",
-                "text": "۲"
-              },
-              {
-                "id": "U_06F3",
-                "text": "۳"
-              },
-              {
-                "id": "U_06F4",
-                "text": "۴"
-              },
-              {
-                "id": "U_06F5",
-                "text": "۵"
-              },
-              {
-                "id": "U_06F6",
-                "text": "۶"
-              },
-              {
-                "id": "U_06F7",
-                "text": "۷"
-              },
-              {
-                "id": "U_06F8",
-                "text": "۸"
-              },
-              {
-                "id": "U_06F9",
-                "text": "۹"
-              },
-              {
-                "id": "U_06F0",
-                "text": "۰"
-              }
-            ]
-          },
-          {
-            "id": 2,
-            "key": [
-              {
-                "id": "U_002D",
-                "text": "-"
-              },
-              {
-                "id": "U_002F",
-                "text": "/"
-              },
-              {
-                "id": "U_003A",
-                "text": ":"
-              },
-              {
-                "id": "U_0028",
-                "text": "("
-              },
-              {
-                "id": "U_0029",
-                "text": ")"
-              },
-              {
-                "id": "U_060B",
-                "text": "؋"
-              },
-              {
-                "id": "U_00A3",
-                "text": "£"
-              },
-              {
-                "id": "U_0040",
-                "text": "@"
-              },
-              {
-                "id": "U_00AB",
-                "text": "«"
-              },
-              {
-                "id": "U_00BB",
-                "text": "»"
-              }
-            ]
-          },
-          {
-            "id": 3,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "#+=",
-                "sp": "1",
-                "width": "200",
-                "nextlayer": "symbols"
-              },
-              {
-                "id": "U_060C",
-                "text": "،"
-              },
-              {
-                "id": "U_061F",
-                "text": "؟"
-              },
-              {
-                "id": "U_06D4",
-                "text": "۔"
-              },
-              {
-                "id": "U_0021",
-                "text": "!"
-              },
-              {
-                "id": "U_002E",
-                "text": "."
-              },
-              {
-                "id": "U_061B",
-                "text": "؛"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          },
-          {
-            "id": 4,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*abc*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "symbols",
-        "row": [
-          {
-            "id": 1,
-            "key": [
-              {
-                "id": "U_005B",
-                "text": "["
-              },
-              {
-                "id": "U_005D",
-                "text": "]"
-              },
-              {
-                "id": "U_007B",
-                "text": "{"
-              },
-              {
-                "id": "U_007D",
-                "text": "}"
-              },
-              {
-                "id": "U_0023",
-                "text": "#"
-              },
-              {
-                "id": "U_066A",
-                "text": "٪"
-              },
-              {
-                "id": "U_005E",
-                "text": "^"
-              },
-              {
-                "id": "U_002A",
-                "text": "*"
-              },
-              {
-                "id": "U_002B",
-                "text": "+"
-              },
-              {
-                "id": "U_003D",
-                "text": "="
-              }
-            ]
-          },
-          {
-            "id": 2,
-            "key": [
-              {
-                "id": "U_005F",
-                "text": "_"
-              },
-              {
-                "id": "U_005C",
-                "text": "\\"
-              },
-              {
-                "id": "U_007C",
-                "text": "|"
-              },
-              {
-                "id": "U_007E",
-                "text": "~"
-              },
-              {
-                "id": "U_003C",
-                "text": "<"
-              },
-              {
-                "id": "U_003E",
-                "text": ">"
-              },
-              {
-                "id": "U_0026",
-                "text": "&"
-              },
-              {
-                "id": "U_2022",
-                "text": "•"
-              },
-              {
-                "id": "U_2019",
-                "text": "’"
-              },
-              {
-                "id": "U_201D",
-                "text": "”"
-              }
-            ]
-          },
-          {
-            "id": 3,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "200",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "U_060C",
-                "text": "،"
-              },
-              {
-                "id": "U_061F",
-                "text": "؟"
-              },
-              {
-                "id": "U_06D4",
-                "text": "۔"
-              },
-              {
-                "id": "U_0021",
-                "text": "!"
-              },
-              {
-                "id": "U_002E",
-                "text": "."
-              },
-              {
-                "id": "U_061B",
-                "text": "؛"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          },
-          {
-            "id": 4,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*abc*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  },
   "phone": {
     "font": "Noto Sans Avestan",
     "displayUnderlying": false,
@@ -770,232 +9,59 @@
           {
             "id": 1,
             "key": [
-              {
-                "id": "K_Q",
-                "text": "𐬖"
-              },
-              {
-                "id": "K_W",
-                "text": "𐬬"
-              },
-              {
-                "id": "K_E",
-                "text": "𐬈"
-              },
-              {
-                "id": "K_R",
-                "text": "𐬭"
-              },
-              {
-                "id": "K_T",
-                "text": "𐬙",
-                "sk": [
-                  {
-                    "id": "U_10B1A",
-                    "text": "𐬚"
-                  }
-                ]
-              },
-              {
-                "id": "K_Y",
-                "text": "𐬫"
-              },
-              {
-                "id": "K_U",
-                "text": "𐬎",
-                "sk": [
-                  {
-                    "id": "U_10B0F",
-                    "text": "𐬏"
-                  }
-                ]
-              },
-              {
-                "id": "K_I",
-                "text": "𐬌",
-                "sk": [
-                  {
-                    "id": "U_10B0D",
-                    "text": "𐬍"
-                  }
-                ]
-              },
-              {
-                "id": "K_O",
-                "text": "𐬊",
-                "sk": [
-                  {
-                    "id": "U_10B0B",
-                    "text": "𐬋"
-                  }
-                ]
-              },
-              {
-                "id": "K_P",
-                "text": "𐬞"
-              }
+              { "id": "K_RBRKT", "text": "𐬰" },
+              { "id": "K_LBRKT", "text": "𐬯" },
+              { "id": "K_P", "text": "𐬚" },
+              { "id": "K_O", "text": "𐬓" },
+              { "id": "K_I", "text": "𐬟" },
+              { "id": "K_U", "text": "𐬖" },
+              { "id": "K_Y", "text": "𐬀", "sk": [ { "id": "U_10B02", "text": "𐬂" }, { "id": "U_10B03", "text": "𐬃" } ] },
+              { "id": "K_T", "text": "𐬆", "sk": [ { "id": "U_10B07", "text": "𐬇" } ] },
+              { "id": "K_R", "text": "𐬑", "sk": [ { "id": "T_DZ", "text": "𐬛𐬰" } ] },
+              { "id": "K_E", "text": "𐬵", "sk": [ { "id": "T_TS", "text": "𐬙𐬯" } ] },
+              { "id": "K_W", "text": "𐬘" },
+              { "id": "K_Q", "text": "𐬗" }
             ]
           },
           {
             "id": 2,
             "key": [
-              {
-                "id": "K_A",
-                "text": "𐬀",
-                "sk": [
-                  {
-                    "id": "U_10B02",
-                    "text": "𐬂"
-                  },
-                  {
-                    "id": "U_10B03",
-                    "text": "𐬃"
-                  }
-                ]
-              },
-              {
-                "id": "K_S",
-                "text": "𐬯"
-              },
-              {
-                "id": "K_D",
-                "text": "𐬛",
-                "sk": [
-                  {
-                    "id": "U_10B1C",
-                    "text": "𐬜"
-                  }
-                ]
-              },
-              {
-                "id": "K_F",
-                "text": "𐬁"
-              },
-              {
-                "id": "K_G",
-                "text": "𐬔"
-              },
-              {
-                "id": "K_H",
-                "text": "𐬵"
-              },
-              {
-                "id": "K_J",
-                "text": "𐬘"
-              },
-              {
-                "id": "K_K",
-                "text": "𐬐"
-              },
-              {
-                "id": "K_L",
-                "text": "𐬮"
-              },
-              {
-                "id": "K_COLON",
-                "text": "𐬱"
-              }
+              { "id": "K_QUOTE", "text": "𐬱", "sk": [ { "id": "U_10B34", "text": "𐬴" } ] },
+              { "id": "K_COLON", "text": "𐬯", "sk": [ { "id": "U_10B08", "text": "𐬈" } ] },
+              { "id": "K_L", "text": "𐬫", "sk": [ { "id": "U_10B0C", "text": "𐬌" }, { "id": "U_10B0D", "text": "𐬍" } ] },
+              { "id": "K_K", "text": "𐬠", "sk": [ { "id": "U_10B1E", "text": "𐬞" } ] },
+              { "id": "K_J", "text": "𐬮", "sk": [ { "id": "U_10B29", "text": "𐬩" } ] },
+              { "id": "K_H", "text": "𐬀", "sk": [ { "id": "U_10B01", "text": "𐬁" }, { "id": "T_ELONG", "text": "ː" } ] },
+              { "id": "K_G", "text": "𐬙", "sk": [ { "id": "U_10B1D", "text": "𐬝" } ] },
+              { "id": "K_F", "text": "𐬥", "sk": [ { "id": "U_10B27", "text": "𐬧" }, { "id": "U_10B04", "text": "𐬄" } ] },
+              { "id": "K_D", "text": "𐬨", "sk": [ { "id": "U_10B05", "text": "𐬅" } ] },
+              { "id": "K_S", "text": "𐬐" },
+              { "id": "K_A", "text": "𐬔" }
             ]
           },
           {
             "id": 3,
             "key": [
-              {
-                "id": "K_SHIFT",
-                "text": "*Shift*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "shift"
-              },
-              {
-                "id": "K_Z",
-                "text": "𐬰"
-              },
-              {
-                "id": "K_X",
-                "text": "𐬑",
-                "sk": [
-                  {
-                    "id": "U_10B13",
-                    "text": "𐬓"
-                  }
-                ]
-              },
-              {
-                "id": "K_C",
-                "text": "𐬗"
-              },
-              {
-                "id": "K_V",
-                "text": "𐬆",
-                "sk": [
-                  {
-                    "id": "U_10B07",
-                    "text": "𐬇"
-                  }
-                ]
-              },
-              {
-                "id": "K_B",
-                "text": "𐬠"
-              },
-              {
-                "id": "K_N",
-                "text": "𐬥",
-                "sk": [
-                  {
-                    "id": "U_10B29",
-                    "text": "𐬩"
-                  },
-                  {
-                    "id": "U_10B04",
-                    "text": "𐬄"
-                  },
-                  {
-                    "id": "U_10B05",
-                    "text": "𐬅"
-                  }
-                ]
-              },
-              {
-                "id": "K_M",
-                "text": "𐬨"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "150"
-              }
+              { "id": "K_SHIFT", "text": "*Shift*", "sp": "1", "width": "120", "nextlayer": "shift" },
+              { "id": "K_PERIOD", "text": "𐬉" },
+              { "id": "K_COMMA", "text": "𐬳" },
+              { "id": "K_M", "text": "𐬲" },
+              { "id": "K_N", "text": "𐬰" },
+              { "id": "K_B", "text": "𐬭" },
+              { "id": "K_V", "text": "𐬜" },
+              { "id": "K_C", "text": "𐬛", "sk": [ { "id": "T_DD", "text": "𐬧𐬛" } ] },
+              { "id": "K_X", "text": "𐬬", "sk": [ { "id": "U_10B0E", "text": "𐬎" }, { "id": "U_10B0F", "text": "𐬏" }, { "id": "U_10B0A", "text": "𐬊" }, { "id": "U_10B0B", "text": "𐬋" } ] },
+              { "id": "T_RR", "text": "𐬧𐬭" },
+              { "id": "K_BKSP", "text": "*BkSp*", "sp": "1", "width": "120" }
             ]
           },
           {
             "id": 4,
             "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
+              { "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "150", "nextlayer": "numeric" },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": "1", "width": "120" },
+              { "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "530" },
+              { "id": "K_ENTER", "text": "*Enter*", "sp": "1", "width": "200" }
             ]
           }
         ]
@@ -1006,183 +72,59 @@
           {
             "id": 1,
             "key": [
-              {
-                "id": "K_Q",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_W",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_E",
-                "text": "𐬉"
-              },
-              {
-                "id": "K_R",
-                "text": "𐬭̣"
-              },
-              {
-                "id": "K_T",
-                "text": "𐬝"
-              },
-              {
-                "id": "K_Y",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_U",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_I",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_O",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_P",
-                "text": "𐬟"
-              }
+              { "id": "K_RBRKT", "text": "𐬰" },
+              { "id": "K_LBRKT", "text": "𐬯" },
+              { "id": "K_P", "text": "𐬚" },
+              { "id": "K_O", "text": "𐬓" },
+              { "id": "K_I", "text": "𐬟" },
+              { "id": "K_U", "text": "𐬖" },
+              { "id": "T_ELONG", "text": "ː" },
+              { "id": "T_AE", "text": "𐬇" },
+              { "id": "T_DZ", "text": "𐬛𐬰" },
+              { "id": "T_TS", "text": "𐬙𐬯" },
+              { "id": "K_W", "text": "𐬘" },
+              { "id": "K_Q", "text": "𐬗" }
             ]
           },
           {
             "id": 2,
             "key": [
-              {
-                "id": "K_A",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_S",
-                "text": "𐬴"
-              },
-              {
-                "id": "K_D",
-                "text": "𐬛̇"
-              },
-              {
-                "id": "K_F",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_G",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_H",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_J",
-                "text": "𐬘̇"
-              },
-              {
-                "id": "K_K",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_L",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_COLON",
-                "text": "",
-                "sp": "9"
-              }
+              { "id": "U_10B34", "text": "𐬴" },
+              { "id": "U_10B08", "text": "𐬈" },
+              { "id": "U_10B0C", "text": "𐬌", "sk": [ { "id": "U_10B0D", "text": "𐬍" } ] },
+              { "id": "U_10B1E", "text": "𐬞" },
+              { "id": "U_10B29", "text": "𐬩" },
+              { "id": "U_10B01", "text": "𐬁" },
+              { "id": "U_10B1D", "text": "𐬝" },
+              { "id": "U_10B27", "text": "𐬧" },
+              { "id": "U_10B05", "text": "𐬅" },
+              { "id": "K_S", "text": "𐬐" },
+              { "id": "K_A", "text": "𐬔" }
             ]
           },
           {
             "id": 3,
             "key": [
-              {
-                "id": "K_SHIFT",
-                "text": "*Shift*",
-                "sp": "2",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_Z",
-                "text": "𐬲"
-              },
-              {
-                "id": "K_X",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_C",
-                "text": "𐬗̇"
-              },
-              {
-                "id": "K_V",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_B",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_N",
-                "text": "𐬧"
-              },
-              {
-                "id": "K_M",
-                "text": "",
-                "sp": "9"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "150"
-              }
+              { "id": "K_SHIFT", "text": "*Shift*", "sp": "2", "width": "120", "nextlayer": "default" },
+              { "id": "K_PERIOD", "text": "𐬉" },
+              { "id": "K_COMMA", "text": "𐬳" },
+              { "id": "K_M", "text": "𐬲" },
+              { "id": "U_10B1D", "text": "𐬝" },
+              { "id": "K_B", "text": "𐬭" },
+              { "id": "U_10B0A", "text": "𐬊", "sk": [ { "id": "U_10B0B", "text": "𐬋" } ] },
+              { "id": "T_DD", "text": "𐬧𐬛" },
+              { "id": "U_10B0E", "text": "𐬎", "sk": [ { "id": "U_10B0F", "text": "𐬏" } ] },
+              { "id": "T_RR", "text": "𐬧𐬭" },
+              { "id": "K_BKSP", "text": "*BkSp*", "sp": "1", "width": "120" }
             ]
           },
           {
             "id": 4,
             "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
+              { "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "150", "nextlayer": "numeric" },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": "1", "width": "120" },
+              { "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "530" },
+              { "id": "K_ENTER", "text": "*Enter*", "sp": "1", "width": "200" }
             ]
           }
         ]
@@ -1193,162 +135,55 @@
           {
             "id": 1,
             "key": [
-              {
-                "id": "U_06F1",
-                "text": "۱"
-              },
-              {
-                "id": "U_06F2",
-                "text": "۲"
-              },
-              {
-                "id": "U_06F3",
-                "text": "۳"
-              },
-              {
-                "id": "U_06F4",
-                "text": "۴"
-              },
-              {
-                "id": "U_06F5",
-                "text": "۵"
-              },
-              {
-                "id": "U_06F6",
-                "text": "۶"
-              },
-              {
-                "id": "U_06F7",
-                "text": "۷"
-              },
-              {
-                "id": "U_06F8",
-                "text": "۸"
-              },
-              {
-                "id": "U_06F9",
-                "text": "۹"
-              },
-              {
-                "id": "U_06F0",
-                "text": "۰"
-              }
+              { "id": "U_06F1", "text": "۱" },
+              { "id": "U_06F2", "text": "۲" },
+              { "id": "U_06F3", "text": "۳" },
+              { "id": "U_06F4", "text": "۴" },
+              { "id": "U_06F5", "text": "۵" },
+              { "id": "U_06F6", "text": "۶" },
+              { "id": "U_06F7", "text": "۷" },
+              { "id": "U_06F8", "text": "۸" },
+              { "id": "U_06F9", "text": "۹" },
+              { "id": "U_06F0", "text": "۰" }
             ]
           },
           {
             "id": 2,
             "key": [
-              {
-                "id": "U_002D",
-                "text": "-"
-              },
-              {
-                "id": "U_002F",
-                "text": "/"
-              },
-              {
-                "id": "U_003A",
-                "text": ":"
-              },
-              {
-                "id": "U_0028",
-                "text": "("
-              },
-              {
-                "id": "U_0029",
-                "text": ")"
-              },
-              {
-                "id": "U_060B",
-                "text": "؋"
-              },
-              {
-                "id": "U_00A3",
-                "text": "£"
-              },
-              {
-                "id": "U_0040",
-                "text": "@"
-              },
-              {
-                "id": "U_00AB",
-                "text": "«"
-              },
-              {
-                "id": "U_00BB",
-                "text": "»"
-              }
+              { "id": "U_002D", "text": "-" },
+              { "id": "U_002F", "text": "/" },
+              { "id": "U_003A", "text": ":" },
+              { "id": "U_0028", "text": "(" },
+              { "id": "U_0029", "text": ")" },
+              { "id": "U_060B", "text": "؋" },
+              { "id": "U_00A3", "text": "£" },
+              { "id": "U_0040", "text": "@" },
+              { "id": "U_00AB", "text": "«" },
+              { "id": "U_00BB", "text": "»" }
             ]
           },
           {
             "id": 3,
             "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "#+=",
-                "sp": "1",
-                "width": "200",
-                "nextlayer": "symbols"
-              },
-              {
-                "id": "U_060C",
-                "text": "،"
-              },
-              {
-                "id": "U_061F",
-                "text": "؟"
-              },
-              {
-                "id": "U_06D4",
-                "text": "۔"
-              },
-              {
-                "id": "U_0021",
-                "text": "!"
-              },
-              {
-                "id": "U_002E",
-                "text": "."
-              },
-              {
-                "id": "U_061B",
-                "text": "؛"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "200"
-              }
+              { "id": "K_NUMLOCK", "text": "#+=", "sp": "1", "width": "160", "nextlayer": "symbols" },
+              { "id": "U_060C", "text": "،" },
+              { "id": "U_061F", "text": "؟" },
+              { "id": "U_06D4", "text": "۔" },
+              { "id": "U_0021", "text": "!" },
+              { "id": "U_002E", "text": "." },
+              { "id": "U_061B", "text": "؛" },
+              { "id": "K_BKSP", "text": "*BkSp*", "sp": "1", "width": "160" }
             ]
           },
           {
             "id": 4,
             "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*abc*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
+              { "id": "K_NUMLOCK", "text": "𐬞𐬙𐬛", "sp": "1", "width": "150", "nextlayer": "default" },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": "1", "width": "110" },
+              { "id": "K_LEFT", "text": "◀", "sp": "1", "width": "100" },
+              { "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "340" },
+              { "id": "K_RIGHT", "text": "▶", "sp": "1", "width": "100" },
+              { "id": "K_ENTER", "text": "*Enter*", "sp": "1", "width": "200" }
             ]
           }
         ]
@@ -1359,166 +194,309 @@
           {
             "id": 1,
             "key": [
-              {
-                "id": "U_005B",
-                "text": "["
-              },
-              {
-                "id": "U_005D",
-                "text": "]"
-              },
-              {
-                "id": "U_007B",
-                "text": "{"
-              },
-              {
-                "id": "U_007D",
-                "text": "}"
-              },
-              {
-                "id": "U_0023",
-                "text": "#"
-              },
-              {
-                "id": "U_066A",
-                "text": "٪"
-              },
-              {
-                "id": "U_005E",
-                "text": "^"
-              },
-              {
-                "id": "U_002A",
-                "text": "*"
-              },
-              {
-                "id": "U_002B",
-                "text": "+"
-              },
-              {
-                "id": "U_003D",
-                "text": "="
-              }
+              { "id": "U_005B", "text": "[" },
+              { "id": "U_005D", "text": "]" },
+              { "id": "U_007B", "text": "{" },
+              { "id": "U_007D", "text": "}" },
+              { "id": "U_0023", "text": "#" },
+              { "id": "U_066A", "text": "٪" },
+              { "id": "U_005E", "text": "^" },
+              { "id": "U_002A", "text": "*" },
+              { "id": "U_002B", "text": "+" },
+              { "id": "U_003D", "text": "=" }
             ]
           },
           {
             "id": 2,
             "key": [
-              {
-                "id": "U_005F",
-                "text": "_"
-              },
-              {
-                "id": "U_005C",
-                "text": "\\"
-              },
-              {
-                "id": "U_007C",
-                "text": "|"
-              },
-              {
-                "id": "U_007E",
-                "text": "~"
-              },
-              {
-                "id": "U_003C",
-                "text": "<"
-              },
-              {
-                "id": "U_003E",
-                "text": ">"
-              },
-              {
-                "id": "U_0026",
-                "text": "&"
-              },
-              {
-                "id": "U_2022",
-                "text": "•"
-              },
-              {
-                "id": "U_2019",
-                "text": "’"
-              },
-              {
-                "id": "U_201D",
-                "text": "”"
-              }
+              { "id": "U_005F", "text": "_" },
+              { "id": "U_005C", "text": "\\" },
+              { "id": "U_007C", "text": "|" },
+              { "id": "U_007E", "text": "~" },
+              { "id": "U_003C", "text": "<" },
+              { "id": "U_003E", "text": ">" },
+              { "id": "U_0026", "text": "&" },
+              { "id": "T_ELONG", "text": "ː" },
+              { "id": "U_2019", "text": "’" },
+              { "id": "U_201D", "text": "”" }
             ]
           },
           {
             "id": 3,
             "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*123*",
-                "sp": "1",
-                "width": "200",
-                "nextlayer": "numeric"
-              },
-              {
-                "id": "U_060C",
-                "text": "،"
-              },
-              {
-                "id": "U_061F",
-                "text": "؟"
-              },
-              {
-                "id": "U_06D4",
-                "text": "۔"
-              },
-              {
-                "id": "U_0021",
-                "text": "!"
-              },
-              {
-                "id": "U_002E",
-                "text": "."
-              },
-              {
-                "id": "U_061B",
-                "text": "؛"
-              },
-              {
-                "id": "K_BKSP",
-                "text": "*BkSp*",
-                "sp": "1",
-                "width": "200"
-              }
+              { "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "160", "nextlayer": "numeric" },
+              { "id": "U_060C", "text": "،" },
+              { "id": "U_061F", "text": "؟" },
+              { "id": "U_06D4", "text": "۔" },
+              { "id": "U_0021", "text": "!" },
+              { "id": "U_002E", "text": "." },
+              { "id": "U_061B", "text": "؛" },
+              { "id": "K_BKSP", "text": "*BkSp*", "sp": "1", "width": "160" }
             ]
           },
           {
             "id": 4,
-            "key": [
-              {
-                "id": "K_NUMLOCK",
-                "text": "*abc*",
-                "sp": "1",
-                "width": "150",
-                "nextlayer": "default"
-              },
-              {
-                "id": "K_LOPT",
-                "text": "*Menu*",
-                "sp": "1",
-                "width": "150"
-              },
-              {
-                "id": "K_SPACE",
-                "text": "Pashto (Avestan)",
-                "width": "500"
-              },
-              {
-                "id": "K_ENTER",
-                "text": "*Enter*",
-                "sp": "1",
-                "width": "200"
-              }
-            ]
-          }
-        ]
-      }
-    ]
-  }
+"key": [
+{ "id": "K_NUMLOCK", "text": "𐬞𐬙𐬛", "sp": "1", "width": "150", "nextlayer": "default" },
+{ "id": "K_LOPT", "text": "Menu", "sp": "1", "width": "110" },
+{ "id": "K_LEFT", "text": "◀", "sp": "1", "width": "100" },
+{ "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "340" },
+{ "id": "K_RIGHT", "text": "▶", "sp": "1", "width": "100" },
+{ "id": "K_ENTER", "text": "Enter", "sp": "1", "width": "200" }
+]
+}
+]
+}
+]
+},
+"tablet": {
+"font": "Noto Sans Avestan",
+"displayUnderlying": false,
+"layer": [
+{
+"id": "default",
+"row": [
+{
+"id": 1,
+"key": [
+{ "id": "K_RBRKT", "text": "𐬰" },
+{ "id": "K_LBRKT", "text": "𐬯" },
+{ "id": "K_P", "text": "𐬚" },
+{ "id": "K_O", "text": "𐬓" },
+{ "id": "K_I", "text": "𐬟" },
+{ "id": "K_U", "text": "𐬖" },
+{ "id": "K_Y", "text": "𐬀", "sk": [ { "id": "U_10B02", "text": "𐬂" }, { "id": "U_10B03", "text": "𐬃" } ] },
+{ "id": "K_T", "text": "𐬆", "sk": [ { "id": "U_10B07", "text": "𐬇" } ] },
+{ "id": "K_R", "text": "𐬑", "sk": [ { "id": "T_DZ", "text": "𐬛𐬰" } ] },
+{ "id": "K_E", "text": "𐬵", "sk": [ { "id": "T_TS", "text": "𐬙𐬯" } ] },
+{ "id": "K_W", "text": "𐬘" },
+{ "id": "K_Q", "text": "𐬗" }
+]
+},
+{
+"id": 2,
+"key": [
+{ "id": "K_QUOTE", "text": "𐬱", "sk": [ { "id": "U_10B34", "text": "𐬴" } ] },
+{ "id": "K_COLON", "text": "𐬯", "sk": [ { "id": "U_10B08", "text": "𐬈" } ] },
+{ "id": "K_L", "text": "𐬫", "sk": [ { "id": "U_10B0C", "text": "𐬌" }, { "id": "U_10B0D", "text": "𐬍" } ] },
+{ "id": "K_K", "text": "𐬠", "sk": [ { "id": "U_10B1E", "text": "𐬞" } ] },
+{ "id": "K_J", "text": "𐬮", "sk": [ { "id": "U_10B29", "text": "𐬩" } ] },
+{ "id": "K_H", "text": "𐬀", "sk": [ { "id": "U_10B01", "text": "𐬁" }, { "id": "T_ELONG", "text": "ː" } ] },
+{ "id": "K_G", "text": "𐬙", "sk": [ { "id": "U_10B1D", "text": "𐬝" } ] },
+{ "id": "K_F", "text": "𐬥", "sk": [ { "id": "U_10B27", "text": "𐬧" }, { "id": "U_10B04", "text": "𐬄" } ] },
+{ "id": "K_D", "text": "𐬨", "sk": [ { "id": "U_10B05", "text": "𐬅" } ] },
+{ "id": "K_S", "text": "𐬐" },
+{ "id": "K_A", "text": "𐬔" }
+]
+},
+{
+"id": 3,
+"key": [
+{ "id": "K_SHIFT", "text": "Shift", "sp": "1", "width": "120", "nextlayer": "shift" },
+{ "id": "K_PERIOD", "text": "𐬉" },
+{ "id": "K_COMMA", "text": "𐬳" },
+{ "id": "K_M", "text": "𐬲" },
+{ "id": "K_N", "text": "𐬰" },
+{ "id": "K_B", "text": "𐬭" },
+{ "id": "K_V", "text": "𐬜" },
+{ "id": "K_C", "text": "𐬛", "sk": [ { "id": "T_DD", "text": "𐬧𐬛" } ] },
+{ "id": "K_X", "text": "𐬬", "sk": [ { "id": "U_10B0E", "text": "𐬎" }, { "id": "U_10B0F", "text": "𐬏" }, { "id": "U_10B0A", "text": "𐬊" }, { "id": "U_10B0B", "text": "𐬋" } ] },
+{ "id": "T_RR", "text": "𐬧𐬭" },
+{ "id": "K_BKSP", "text": "BkSp", "sp": "1", "width": "120" }
+]
+},
+{
+"id": 4,
+"key": [
+{ "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "150", "nextlayer": "numeric" },
+{ "id": "K_LOPT", "text": "Menu", "sp": "1", "width": "120" },
+{ "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "530" },
+{ "id": "K_ENTER", "text": "Enter", "sp": "1", "width": "200" }
+]
+}
+]
+},
+{
+"id": "shift",
+"row": [
+{
+"id": 1,
+"key": [
+{ "id": "K_RBRKT", "text": "𐬰" },
+{ "id": "K_LBRKT", "text": "𐬯" },
+{ "id": "K_P", "text": "𐬚" },
+{ "id": "K_O", "text": "𐬓" },
+{ "id": "K_I", "text": "𐬟" },
+{ "id": "K_U", "text": "𐬖" },
+{ "id": "T_ELONG", "text": "ː" },
+{ "id": "T_AE", "text": "𐬇" },
+{ "id": "T_DZ", "text": "𐬛𐬰" },
+{ "id": "T_TS", "text": "𐬙𐬯" },
+{ "id": "K_W", "text": "𐬘" },
+{ "id": "K_Q", "text": "𐬗" }
+]
+},
+{
+"id": 2,
+"key": [
+{ "id": "U_10B34", "text": "𐬴" },
+{ "id": "U_10B08", "text": "𐬈" },
+{ "id": "U_10B0C", "text": "𐬌", "sk": [ { "id": "U_10B0D", "text": "𐬍" } ] },
+{ "id": "U_10B1E", "text": "𐬞" },
+{ "id": "U_10B29", "text": "𐬩" },
+{ "id": "U_10B01", "text": "𐬁" },
+{ "id": "U_10B1D", "text": "𐬝" },
+{ "id": "U_10B27", "text": "𐬧" },
+{ "id": "U_10B05", "text": "𐬅" },
+{ "id": "K_S", "text": "𐬐" },
+{ "id": "K_A", "text": "𐬔" }
+]
+},
+{
+"id": 3,
+"key": [
+{ "id": "K_SHIFT", "text": "Shift", "sp": "2", "width": "120", "nextlayer": "default" },
+{ "id": "K_PERIOD", "text": "𐬉" },
+{ "id": "K_COMMA", "text": "𐬳" },
+{ "id": "K_M", "text": "𐬲" },
+{ "id": "U_10B1D", "text": "𐬝" },
+{ "id": "K_B", "text": "𐬭" },
+{ "id": "U_10B0A", "text": "𐬊", "sk": [ { "id": "U_10B0B", "text": "𐬋" } ] },
+{ "id": "T_DD", "text": "𐬧𐬛" },
+{ "id": "U_10B0E", "text": "𐬎", "sk": [ { "id": "U_10B0F", "text": "𐬏" } ] },
+{ "id": "T_RR", "text": "𐬧𐬭" },
+{ "id": "K_BKSP", "text": "BkSp", "sp": "1", "width": "120" }
+]
+},
+{
+"id": 4,
+"key": [
+{ "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "150", "nextlayer": "numeric" },
+{ "id": "K_LOPT", "text": "Menu", "sp": "1", "width": "120" },
+{ "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "530" },
+{ "id": "K_ENTER", "text": "Enter", "sp": "1", "width": "200" }
+]
+}
+]
+},
+{
+"id": "numeric",
+"row": [
+{
+"id": 1,
+"key": [
+{ "id": "U_06F1", "text": "۱" },
+{ "id": "U_06F2", "text": "۲" },
+{ "id": "U_06F3", "text": "۳" },
+{ "id": "U_06F4", "text": "۴" },
+{ "id": "U_06F5", "text": "۵" },
+{ "id": "U_06F6", "text": "۶" },
+{ "id": "U_06F7", "text": "۷" },
+{ "id": "U_06F8", "text": "۸" },
+{ "id": "U_06F9", "text": "۹" },
+{ "id": "U_06F0", "text": "۰" }
+]
+},
+{
+"id": 2,
+"key": [
+{ "id": "U_002D", "text": "-" },
+{ "id": "U_002F", "text": "/" },
+{ "id": "U_003A", "text": ":" },
+{ "id": "U_0028", "text": "(" },
+{ "id": "U_0029", "text": ")" },
+{ "id": "U_060B", "text": "؋" },
+{ "id": "U_00A3", "text": "£" },
+{ "id": "U_0040", "text": "@" },
+{ "id": "U_00AB", "text": "«" },
+{ "id": "U_00BB", "text": "»" }
+]
+},
+{
+"id": 3,
+"key": [
+{ "id": "K_NUMLOCK", "text": "#+=", "sp": "1", "width": "160", "nextlayer": "symbols" },
+{ "id": "U_060C", "text": "،" },
+{ "id": "U_061F", "text": "؟" },
+{ "id": "U_06D4", "text": "۔" },
+{ "id": "U_0021", "text": "!" },
+{ "id": "U_002E", "text": "." },
+{ "id": "U_061B", "text": "؛" },
+{ "id": "K_BKSP", "text": "BkSp", "sp": "1", "width": "160" }
+]
+},
+{
+"id": 4,
+"key": [
+{ "id": "K_NUMLOCK", "text": "𐬞𐬙𐬛", "sp": "1", "width": "150", "nextlayer": "default" },
+{ "id": "K_LOPT", "text": "Menu", "sp": "1", "width": "110" },
+{ "id": "K_LEFT", "text": "◀", "sp": "1", "width": "100" },
+{ "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "340" },
+{ "id": "K_RIGHT", "text": "▶", "sp": "1", "width": "100" },
+{ "id": "K_ENTER", "text": "Enter", "sp": "1", "width": "200" }
+]
+}
+]
+},
+{
+"id": "symbols",
+"row": [
+{
+"id": 1,
+"key": [
+{ "id": "U_005B", "text": "[" },
+{ "id": "U_005D", "text": "]" },
+{ "id": "U_007B", "text": "{" },
+{ "id": "U_007D", "text": "}" },
+{ "id": "U_0023", "text": "#" },
+{ "id": "U_066A", "text": "٪" },
+{ "id": "U_005E", "text": "^" },
+{ "id": "U_002A", "text": "*" },
+{ "id": "U_002B", "text": "+" },
+{ "id": "U_003D", "text": "=" }
+]
+},
+{
+"id": 2,
+"key": [
+{ "id": "U_005F", "text": "_" },
+{ "id": "U_005C", "text": "\" },
+{ "id": "U_007C", "text": "|" },
+{ "id": "U_007E", "text": "~" },
+{ "id": "U_003C", "text": "<" },
+{ "id": "U_003E", "text": ">" },
+{ "id": "U_0026", "text": "&" },
+{ "id": "T_ELONG", "text": "ː" },
+{ "id": "U_2019", "text": "’" },
+{ "id": "U_201D", "text": "”" }
+]
+},
+{
+"id": 3,
+"key": [
+{ "id": "K_NUMLOCK", "text": "۱۲۳", "sp": "1", "width": "160", "nextlayer": "numeric" },
+{ "id": "U_060C", "text": "،" },
+{ "id": "U_061F", "text": "؟" },
+{ "id": "U_06D4", "text": "۔" },
+{ "id": "U_0021", "text": "!" },
+{ "id": "U_002E", "text": "." },
+{ "id": "U_061B", "text": "؛" },
+{ "id": "K_BKSP", "text": "BkSp", "sp": "1", "width": "160" }
+]
+},
+{
+"id": 4,
+"key": [
+{ "id": "K_NUMLOCK", "text": "𐬞𐬙𐬛", "sp": "1", "width": "150", "nextlayer": "default" },
+{ "id": "K_LOPT", "text": "Menu", "sp": "1", "width": "110" },
+{ "id": "K_LEFT", "text": "◀", "sp": "1", "width": "100" },
+{ "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "340" },
+{ "id": "K_RIGHT", "text": "▶", "sp": "1", "width": "100" },
+{ "id": "K_ENTER", "text": "Enter", "sp": "1", "width": "200" }
+]
+}
+]
+}
+]
+}
 }
