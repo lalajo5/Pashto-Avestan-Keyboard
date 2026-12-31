@@ -176,13 +176,11 @@
             ]
           },
           {
-            "id": 4,
+                        "id": 4,
             "key": [
               { "id": "K_NUMLOCK", "text": "𐬞𐬙𐬛", "sp": "1", "width": "150", "nextlayer": "default" },
-              { "id": "K_LOPT", "text": "*Menu*", "sp": "1", "width": "110" },
-              { "id": "K_LEFT", "text": "◀", "sp": "1", "width": "100" },
-              { "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "340" },
-              { "id": "K_RIGHT", "text": "▶", "sp": "1", "width": "100" },
+              { "id": "K_LOPT", "text": "*Menu*", "sp": "1", "width": "120" },
+              { "id": "K_SPACE", "text": "Pashto (Avestan)", "width": "530" },
               { "id": "K_ENTER", "text": "*Enter*", "sp": "1", "width": "200" }
             ]
           }
