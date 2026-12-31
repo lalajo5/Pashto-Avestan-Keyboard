@@ -1,0 +1,26 @@
+name: Build Pashto Avestan Font & Keyboard
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build Custom Font
+        run: |
+          pip install fonttools
+          python build_font.py
+      - name: Compile Keyman Package
+        run: |
+          npm install -g @keymanapp/kmc
+          kmc build pashto_avestan.kmn
+          kmc build pashto_avestan.kps
+      - name: Upload Finished iPhone Package & Font
+        uses: actions/upload-artifact@v4
+        with:
+          name: PashtoAvestan-iPhone-Build
+          path: |
+            PashtoAvestan.ttf
+            pashto_avestan.kmp
