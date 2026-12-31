@@ -143,7 +143,4 @@ c ---------------------------------------------------------------------------
 + [K_8]             > U+06F8
 + [K_9]             > U+06F9
 + [K_0]             > U+06F0
-+ [SHIFT K_COMMA]   > U+060C           c Arabic comma ،
-+ [SHIFT K_COLON]   > U+061B           c Arabic semicolon ؛
-+ [SHIFT K_PERIOD]  > U+06D4           c Pashto full stop ۔
 + [SHIFT K_SLASH]   > U+061F           c Arabic question mark ؟
