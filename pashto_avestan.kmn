@@ -1,9 +1,117 @@
-store(&VERSION) '15.0'
-store(&NAME) 'Pashto Avestan'
+============================================================================
+c  Pashto (Avestan) - phonetic Pashto typed in the Avestan script
+c  Positional layout (QWERTY key positions); same rules serve desktop + touch.
+c  Dotted consonants use U+0307 (combining dot ABOVE) so they render in
+c  Noto Sans Avestan without a custom font.
+c ============================================================================
+
+store(&VERSION) '17.0'
+store(&NAME) 'Pashto (Avestan)'
+store(&KEYBOARDVERSION) '2.0'
+store(&COPYRIGHT) '(c) 2026 Custom'
+store(&MESSAGE) 'Phonetic Pashto keyboard using the Avestan script'
 store(&TARGETS) 'any'
-store(&LAYOUTFILE) 'pashto_avestan.keyman-touch-layout'
+store(&MNEMONICLAYOUT) '0'
 store(&KMW_RTL) '1'
+store(&LAYOUTFILE) 'pashto_avestan.keyman-touch-layout'
+
+store(&CAPSALWAYSOFF) '1'
 
 begin Unicode > use(main)
 
+c ---------------------------------------------------------------------------
+c  Stores
+c ---------------------------------------------------------------------------
+c Base letters that can carry a dot above (d, r, c-hat, j)
+store(dotBase) U+10B1B U+10B2D U+10B17 U+10B18
+
 group(main) using keys
+
+c ---------------------------------------------------------------------------
+c  Smart backspace: base letter + U+0307 is deleted in ONE tap.
+c  (Kept first in the group so it always wins over the default backspace.)
+c ---------------------------------------------------------------------------
+any(dotBase) U+0307 + [K_BKSP] > nul
+
+c ---------------------------------------------------------------------------
+c  DEFAULT layer - vowels (7 primary)
+c ---------------------------------------------------------------------------
++ [K_A]     > U+10B00   c a
++ [K_F]     > U+10B01   c a-macron (long a)
++ [K_V]     > U+10B06   c schwa
++ [K_E]     > U+10B08   c e
++ [K_I]     > U+10B0C   c i
++ [K_O]     > U+10B0A   c o
++ [K_U]     > U+10B0E   c u
+
+c ---------------------------------------------------------------------------
+c  DEFAULT layer - consonants (20)
+c ---------------------------------------------------------------------------
++ [K_B]     > U+10B20   c b
++ [K_P]     > U+10B1E   c p
++ [K_T]     > U+10B19   c t
++ [K_J]     > U+10B18   c j
++ [K_C]     > U+10B17   c c-hacek
++ [K_X]     > U+10B11   c x
++ [K_D]     > U+10B1B   c d
++ [K_R]     > U+10B2D   c r
++ [K_Z]     > U+10B30   c z
++ [K_S]     > U+10B2F   c s
++ [K_COLON] > U+10B31   c s-hacek (the ; key)
++ [K_Q]     > U+10B16   c gh
++ [K_K]     > U+10B10   c k
++ [K_G]     > U+10B14   c g
++ [K_L]     > U+10B2E   c l
++ [K_M]     > U+10B28   c m
++ [K_N]     > U+10B25   c n
++ [K_W]     > U+10B2C   c w
++ [K_H]     > U+10B35   c h
++ [K_Y]     > U+10B2B   c y
+
+c ---------------------------------------------------------------------------
+c  SHIFT layer - retroflexes, affricates, f, z-hacek, s-dot-hacek, e-macron
+c ---------------------------------------------------------------------------
++ [SHIFT K_E] > U+10B09               c ee (e-macron)
++ [SHIFT K_T] > U+10B1D               c retroflex t
++ [SHIFT K_P] > U+10B1F               c f
++ [SHIFT K_D] > U+10B1B U+0307        c retroflex d
++ [SHIFT K_R] > U+10B2D U+0307        c retroflex r
++ [SHIFT K_S] > U+10B34               c s-dot-hacek
++ [SHIFT K_Z] > U+10B32               c z-hacek
++ [SHIFT K_C] > U+10B17 U+0307        c ts
++ [SHIFT K_J] > U+10B18 U+0307        c dz
++ [SHIFT K_N] > U+10B27               c retroflex n
+
+c ---------------------------------------------------------------------------
+c  DESKTOP ONLY - AltGr (Right Alt) extras = the touch long-press popups
+c ---------------------------------------------------------------------------
++ [RALT K_T]       > U+10B1A   c theta
++ [RALT K_D]       > U+10B1C   c delta
++ [RALT K_X]       > U+10B13   c x-w
++ [RALT K_N]       > U+10B29   c velar nasal (as specified)
++ [RALT SHIFT K_N] > U+10B04   c nasal vowel an
++ [RALT SHIFT K_M] > U+10B05   c nasal vowel aan
++ [RALT K_A]       > U+10B02   c ao
++ [RALT SHIFT K_A] > U+10B03   c aao
++ [RALT K_V]       > U+10B07   c aee
++ [RALT K_I]       > U+10B0D   c long i
++ [RALT K_O]       > U+10B0B   c long o
++ [RALT K_U]       > U+10B0F   c long u
+
+c ---------------------------------------------------------------------------
+c  DESKTOP ONLY - digits and Pashto punctuation
+c ---------------------------------------------------------------------------
++ [K_1] > U+06F1
++ [K_2] > U+06F2
++ [K_3] > U+06F3
++ [K_4] > U+06F4
++ [K_5] > U+06F5
++ [K_6] > U+06F6
++ [K_7] > U+06F7
++ [K_8] > U+06F8
++ [K_9] > U+06F9
++ [K_0] > U+06F0
++ [K_COMMA]         > U+060C   c Arabic comma
++ [SHIFT K_COMMA]   > U+061B   c Arabic semicolon
++ [SHIFT K_PERIOD]  > U+06D4   c full stop (Urdu-style)
++ [SHIFT K_SLASH]   > U+061F   c Arabic question mark
