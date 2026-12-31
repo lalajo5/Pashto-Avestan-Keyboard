@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>17.0.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+  </Options>
+  <Info>
+    <Name URL="">Pashto Avestan</Name>
+    <Copyright URL="">Custom</Copyright>
+    <Author URL="">Custom</Author>
+    <Version URL="">1.0</Version>
+  </Info>
+  <Files>
+    <File>
+      <Name>pashto_avestan.kmx</Name>
+      <Description>Keyboard Pashto Avestan</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>pashto_avestan.js</Name>
+      <Description>Keyboard Pashto Avestan Web/Touch</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>PashtoAvestan.ttf</Name>
+      <Description>Font Pashto Avestan</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.ttf</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Pashto Avestan</Name>
+      <ID>pashto_avestan</ID>
+      <Version>1.0</Version>
+      <RTL>True</RTL>
+      <OSKFont>PashtoAvestan.ttf</OSKFont>
+      <DisplayFont>PashtoAvestan.ttf</DisplayFont>
+      <Languages>
+        <Language ID="ps-Avst">Pashto (Avestan)</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>
