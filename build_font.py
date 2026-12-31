@@ -40,5 +40,10 @@ add_glyph("pashto_ts", 0xF003, [(0x10B17, 0, 0, 1.0), (dot_cp, 200, 680, 0.9)])
 # U+F004: dz (Avestan 'j' 0x10B18 + over-dot)
 add_glyph("pashto_dz", 0xF004, [(0x10B18, 0, 0, 1.0), (dot_cp, 200, 680, 0.9)])
 
+for record in font["name"].names:
+    if record.nameID in (1, 3, 4, 6):
+        text = "PashtoAvestan" if record.nameID == 6 else "Pashto Avestan"
+        record.string = text.encode(record.getEncoding())
+
 font.save("PashtoAvestan.ttf")
 print("Built PashtoAvestan.ttf successfully!")
