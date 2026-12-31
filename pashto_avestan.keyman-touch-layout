@@ -1,0 +1,58 @@
+{
+  "phone": {
+    "font": "PashtoAvestan.ttf",
+    "displayUnderlying": false,
+    "layer": [
+      {
+        "id": "default",
+        "row": [
+          {
+            "id": 1,
+            "key": [
+              { "id": "U_10B1E", "text": "𐬞" },
+              { "id": "U_10B19", "text": "𐬙", "sk": [{ "id": "U_10B1D", "text": "𐬝" }, { "id": "U_10B1A", "text": "𐬚" }] },
+              { "id": "U_10B1B", "text": "𐬛", "sk": [{ "id": "U_F001", "text": "" }, { "id": "U_10B1C", "text": "𐬜" }] },
+              { "id": "U_10B10", "text": "𐬐", "sk": [{ "id": "U_10B11", "text": "𐬑" }, { "id": "U_10B13", "text": "𐬓" }] },
+              { "id": "U_10B14", "text": "𐬔" },
+              { "id": "U_10B17", "text": "𐬗", "sk": [{ "id": "U_F003", "text": "" }] },
+              { "id": "U_10B18", "text": "𐬘", "sk": [{ "id": "U_F004", "text": "" }] },
+              { "id": "U_10B1F", "text": "𐬟" },
+              { "id": "U_10B2C", "text": "𐬬" }
+            ]
+          },
+          {
+            "id": 2,
+            "key": [
+              { "id": "U_10B00", "text": "𐬀", "sk": [{ "id": "U_10B01", "text": "𐬁" }, { "id": "U_F000", "text": "" }, { "id": "U_10B06", "text": "𐬆" }] },
+              { "id": "U_10B08", "text": "𐬈", "sk": [{ "id": "U_10B09", "text": "𐬉" }] },
+              { "id": "U_10B0C", "text": "𐬌", "sk": [{ "id": "U_02D0", "text": "ː" }] },
+              { "id": "U_10B0A", "text": "𐬊" },
+              { "id": "U_10B0E", "text": "𐬎" },
+              { "id": "U_10B2F", "text": "𐬯", "sk": [{ "id": "U_10B31", "text": "𐬱" }, { "id": "U_10B34", "text": "𐬴" }] },
+              { "id": "U_10B30", "text": "𐬰", "sk": [{ "id": "U_10B32", "text": "𐬲" }] },
+              { "id": "U_10B35", "text": "𐬵" }
+            ]
+          },
+          {
+            "id": 3,
+            "key": [
+              { "id": "U_10B28", "text": "𐬨" },
+              { "id": "U_10B25", "text": "𐬥", "sk": [{ "id": "U_10B27", "text": "𐬧" }, { "id": "U_10B29", "text": "𐬩" }] },
+              { "id": "U_10B2D", "text": "𐬭", "sk": [{ "id": "U_F002", "text": "" }] },
+              { "id": "U_10B2E", "text": "𐬮" },
+              { "id": "U_10B2B", "text": "𐬫" },
+              { "id": "K_BKSP", "text": "*BkSp*", "sp": 1, "width": 150 }
+            ]
+          },
+          {
+            "id": 4,
+            "key": [
+              { "id": "K_SPACE", "text": " ", "width": 700 },
+              { "id": "K_ENTER", "text": "*Enter*", "sp": 1, "width": 200 }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
